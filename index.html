@@ -1,0 +1,8 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Folia · Reader</title>
+<link rel=stylesheet href=style.css?v=upload1><script src=lucide.min.js></script><script src=tesseract.min.js></script><script src=jsQR.js></script><script src=zx.js></script><script src=html2canvas.min.js></script>
+<body><header><strong><i data-lucide=book-open></i>Folia</strong><button id=library><i data-lucide=library></i><span>Library</span></button><div id=title></div><button id=sound title="Page sound"></button><button id=appearance title="Reading settings">Aa</button><button id=upload><i data-lucide=upload></i><span>Upload PDF</span></button></header>
+<nav></nav><main><div id=stage><article id=paper></article></div></main>
+<footer><button id=contents title="Contents and notes"><i data-lucide=list></i></button><button id=prev title="Previous page"><i data-lucide=chevron-left></i></button><div id=track><input type=range min=1 id=progress><button id=counter></button></div><button id=next title="Next page"><i data-lucide=chevron-right></i></button><button id=bookmark title="Bookmark page"><i data-lucide=bookmark></i></button></footer>
+<input hidden type=file id=file accept=".pdf,application/pdf"><input hidden type=file id=imageFile accept="image/*"><input hidden type=file id=photo accept="image/*" capture=environment>
+<dialog><div id=heading><b></b><button onclick="this.closest('dialog').close()" aria-label=Close>✕</button></div><section></section></dialog><output hidden></output>
+<script type=module src=app.js?v=quillbot2></script></body></html>
